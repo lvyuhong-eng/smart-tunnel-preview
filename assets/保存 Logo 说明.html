@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>保存 Logo 说明</title>
+    <style>
+        body {
+            font-family: 'Microsoft YaHei', sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #f5f7fa;
+        }
+        .card {
+            background: white;
+            border-radius: 8px;
+            padding: 30px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #253D9B;
+            margin-bottom: 20px;
+        }
+        .step {
+            margin: 20px 0;
+            padding: 15px;
+            background: #f5f7fa;
+            border-left: 4px solid #253D9B;
+            border-radius: 4px;
+        }
+        .step h3 {
+            color: #253D9B;
+            margin-top: 0;
+        }
+        .code {
+            background: #1a1a1a;
+            color: #4aff4a;
+            padding: 15px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            margin: 10px 0;
+            overflow-x: auto;
+        }
+        .note {
+            background: #fff7e6;
+            border-left: 4px solid #faad14;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .logo-preview {
+            text-align: center;
+            padding: 20px;
+            background: white;
+            border: 1px solid #e8e8e8;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        .logo-preview img {
+            max-width: 200px;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>📋 添加云南建投 Logo 说明</h1>
+        
+        <div class="logo-preview">
+            <p style="color: #8c8c8c; margin-bottom: 10px;">Logo 预览（示例）：</p>
+            <div style="font-size: 80px; color: #253D9B; font-weight: bold;">云南建投</div>
+            <div style="color: #ff4d4f; font-weight: bold; margin-top: 5px;">— YCIH —</div>
+        </div>
+
+        <div class="step">
+            <h3>方法一：直接复制（推荐）</h3>
+            <p>1. 在聊天窗口中右键点击 Logo 图片</p>
+            <p>2. 选择"复制图片"</p>
+            <p>3. 打开文件资源管理器，进入 <code>e:\智慧隧道\frontend\assets\</code></p>
+            <p>4. 右键粘贴，将图片重命名为 <code>logo.png</code></p>
+        </div>
+
+        <div class="step">
+            <h3>方法二：保存图片</h3>
+            <p>1. 在聊天窗口中右键点击 Logo 图片</p>
+            <p>2. 选择"图片另存为..."</p>
+            <p>3. 保存到 <code>e:\智慧隧道\frontend\assets\logo.png</code></p>
+        </div>
+
+        <div class="step">
+            <h3>方法三：使用截图工具</h3>
+            <p>1. 使用微信/QQ/Windows 截图工具截取 Logo</p>
+            <p>2. 保存到 <code>e:\智慧隧道\frontend\assets\logo.png</code></p>
+        </div>
+
+        <div class="note">
+            <strong>💡 提示：</strong>
+            <ul style="margin: 10px 0 0 20px;">
+                <li>推荐格式：PNG（支持透明背景）</li>
+                <li>推荐尺寸：200x200 像素或更大</li>
+                <li>如果暂时没有图片，系统会显示"云"字作为占位符</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h3>✅ 验证</h3>
+            <p>保存完成后，双击打开 <code>e:\智慧隧道\frontend\index.html</code></p>
+            <p>如果 Logo 显示正确，你会在页面左上角看到云南建投的标志</p>
+        </div>
+
+        <div class="code">
+# 文件位置<br>
+e:\智慧隧道\frontend\assets\logo.png<br>
+<br>
+# 当前状态<br>
+系统已配置完成，只需将 Logo 图片放到上述位置即可自动显示
+        </div>
+    </div>
+</body>
+</html>
